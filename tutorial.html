@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moto Compass チュートリアル</title>
+<meta name="description" content="バイク探索アプリ Moto Compass のチュートリアル。使い方のご案内。">
+<style>
+  :root {
+    --bg: #0b0f14;
+    --panel: #121922;
+    --text: #e8edf2;
+    --muted: #9aa7b4;
+    --line: #1f2a36;
+    --accent: #4a9eff;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --bg: #ffffff; --panel: #f4f6f8; --text: #16202a;
+      --muted: #5a6a78; --line: #dde3e9; --accent: #0a66c2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+    line-height: 1.8; font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 16px 80px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 32px; }
+  h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: .01em; }
+  .tagline { color: var(--muted); margin: 0; }
+  h2 { font-size: 20px; margin: 40px 0 12px; }
+  h3 { font-size: 16px; margin: 24px 0 4px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; }
+  .faq h3 { color: var(--text); }
+  .faq p { margin: 4px 0 0; color: var(--muted); }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  .en { margin-top: 40px; font-size: 14px; color: var(--muted); }
+  code { background: var(--panel); padding: 2px 6px; border-radius: 4px; font-size: .9em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>Moto Compass</h1>
+  <p class="tagline">バイク探索地図 — チュートリアル</p>
+</header>
+<p>走った場所の雲が晴れて、あなただけの日本地図ができあがっていく探索アプリです。</p>
+<h2>1. 最初にやること</h2>
+<ul>
+<li>位置情報を許可してください（「設定」アプリ →「プライバシーとセキュリティ」→「位置情報サービス」→「Moto Compass」）。</li>
+<li>地図画面または探す画面の「Ride」ボタンから開始してください。アプリを開いているだけでは記録されません。</li>
+</ul>
+<h2>2. 走る</h2>
+<ul>
+<li>Ride中は画面を消していても記録が続きます。走行中にiPhoneを操作する必要はありません。</li>
+<li>同じエリアに少しとどまると雲が晴れます。通過するだけの短い時間では確定しないことがあります。</li>
+<li>バッテリーは実測で1時間あたり10%未満です。</li>
+</ul>
+<h2>3. 探す</h2>
+<ul>
+<li>「探す」画面のコンパスは、未踏エリアの多いおおまかな方向を示します。道順の案内ではありません。</li>
+<li>ルート案内機能はありません。走行中に画面の操作や注視を求めない方針のためです。</li>
+</ul>
+<h2>4. 雲が晴れたら</h2>
+<p>その土地の史跡が現れます。史跡の情報はWikidata（CC0 パブリックドメイン）を出典としています。</p>
+<h2>5. データについて</h2>
+<ul>
+<li>記録はすべてお使いのiPhoneの中だけに保存されます。サーバーへ送信することはありません。アカウント登録も不要です。</li>
+<li>探索の対象は日本国内のみです。</li>
+<li>アプリを削除すると探索した記録も失われます。機種変更の際は、iPhone全体のバックアップから復元すると探索状態も一緒に復元されます。</li>
+<li>記録をすべて消す場合は、アプリ内の「設定」タブにある「すべてのデータを削除」から消去できます。元に戻すことはできません。</li>
+</ul>
+<footer>
+<p><a href="index.html">サポートページ</a> · <a href="privacy.html">プライバシーポリシー</a></p>
+</footer>
+</div>
+</body>
+</html>
